@@ -2,7 +2,7 @@
 
 **How to ship real software without writing code.**
 
-By **Mudlark** (Myles Langston Pinder-Speight) — a man who cannot write code, who has shipped working Android software from a phone, from a hotel room, in December 2026.
+By **Mudlark** — a man who cannot write code, who has shipped working Android software from a phone, from a hotel room, in December 2026.
 
 ---
 
