@@ -22,7 +22,7 @@ You cannot code. Neither can I. This handbook will not teach you to code. It tea
 2. **Verification** — checking what comes back like it might be lying to you: hashes, permissions, version read-backs, evidence.
 3. **Record-keeping** — the failure log, the changelog, the receipts. The record is what makes you the authority on your own system.
 
-The code is the cheap part. It was always the cheap part. If AI writes all the code in the future, that future is already here for the person running this loop. The apps are real. The installs are real. The developer account carries my legal name. The only fake part is the typing.
+The code is the cheap part. It was always the cheap part. If AI writes all the code in the future, that future is already here for the person running this loop. The apps are real. The installs are real. The only fake part is the typing.
 
 ## What's in the pack
 
